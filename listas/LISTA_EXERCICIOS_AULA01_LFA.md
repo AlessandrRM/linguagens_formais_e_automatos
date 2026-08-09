@@ -3,9 +3,9 @@
 ## Linguagens Formais e Autômatos
 
 **Tema:** sintaxe, semântica e análise de código  
-**Professor:** __________________________________________  
-**Aluno(a):** ___________________________________________  
-**Turma:** ___________________ **Data:** ____/____/________
+**Professor:** Murillo Edson de Carvalho Souza  
+**Aluno(a):** Alessandro Ribeiro Moreira  
+**Turma:** ENGCDM3B **Data:** 09/08/2026
 
 ---
 
@@ -45,26 +45,29 @@ Classifique cada sentença utilizando uma das categorias:
 
 | Item | Sentença | Classificação | Justificativa |
 |---:|---|:---:|---|
-| 1 | “As flores são belas.” |  |  |
-| 2 | “As flores é bela.” |  |  |
-| 3 | “Vou corre hoje no parque.” |  |  |
-| 4 | “Água bebeu José.” |  |  |
-| 5 | “O aluno acabou a prova.” |  |  |
+| 1 | “As flores são belas.” | A | Está com concordância adequada do verbo com o sujeito |
+| 2 | “As flores é bela.” | B | Tem erro de concordância com o verbo, deveria ser são e belas deveria está no plural |
+| 3 | “Vou corre hoje no parque.” | C | Falta o identificador de ação, o certo deveria ser "correr" |
+| 4 | “Água bebeu José.” | C |  | Possui confusão dentro do contexto, por exemplo, a água não pode beber joão, mas joão pode beber água
+| 5 | “O aluno acabou a prova.” | B | Falta um acento de crase no "a" antes de prova |
 
 ### Questões complementares
 
 1. A sentença do item 4 é impossível em português ou apenas incomum na ordem mais frequente? Explique.
 
    **Resposta:**  
-   ____________________________________________________________________________  
+   A senteça está em um sentido incomum dentro da escrita. Não é algo possível dentro do contexto real.  
    ____________________________________________________________________________
 
 2. Reescreva todas as sentenças problemáticas de maneira adequada ao português usual.
 
    **Resposta:**  
-   ____________________________________________________________________________  
+   As flores são belas
+   As flores são belas  
+   Vou correr hoje no parque
+   José bebeu água
+   O aluno acabou à prova
    ____________________________________________________________________________
-
 ---
 
 ## Exercício 2 — Sintaxe e semântica na programação
@@ -83,10 +86,10 @@ Analise os trechos abaixo. Classifique o problema predominante como:
 45 := a;
 ```
 
-Classificação: ________
+Classificação: Sintático
 
 Justificativa:  
-____________________________________________________________________________  
+Não segue o padrão de estrutura de uma pseudolinguagem de programação.  
 ____________________________________________________________________________
 
 ### Item 2
@@ -95,10 +98,10 @@ ____________________________________________________________________________
 então (a < 10) se;
 ```
 
-Classificação: ________
+Classificação: Sintático
 
 Justificativa:  
-____________________________________________________________________________  
+Não segue o padrão de estrutura de uma pseudolinguagem de programação.  
 ____________________________________________________________________________
 
 ### Item 3
@@ -108,10 +111,10 @@ inteiro soma;
 soma := 4.5;
 ```
 
-Classificação: ________
+Classificação: Válido
 
 Justificativa:  
-____________________________________________________________________________  
+Não apresenta erro de linguagem nem de sentido  
 ____________________________________________________________________________
 
 ### Item 4
@@ -122,10 +125,10 @@ media := 10.0;
 
 Considere que `media` não foi declarada anteriormente.
 
-Classificação: ________
+Classificação: Sintático
 
 Justificativa:  
-____________________________________________________________________________  
+Não segue o padrão de estrutura de uma pseudolinguagem de programação.  
 ____________________________________________________________________________
 
 ### Item 5
@@ -135,10 +138,10 @@ real media;
 media := 10.0;
 ```
 
-Classificação: ________
+Classificação: Válido
 
 Justificativa:  
-____________________________________________________________________________  
+A estrutura foi reconhecida dentro de um padrão. Possui sua declaração e logo após sua atribuição.  
 ____________________________________________________________________________
 
 ### Item 6
@@ -150,10 +153,10 @@ se a < 10 então
 
 Considere que `a` foi declarada como inteira.
 
-Classificação: ________
+Classificação: Válido
 
 Justificativa:  
-____________________________________________________________________________  
+A estrutura é valida e apresenta uma prática correta.  
 ____________________________________________________________________________
 
 ---
@@ -168,8 +171,8 @@ Explique a classe gramatical e o significado da palavra destacada em cada frase.
 2. “O **caminho** é longo.”
 
 **Explicação:**  
-____________________________________________________________________________  
-____________________________________________________________________________  
+1. Caminho apresenta um sentido de verbo, ou seja, o ato de está caminhando.  
+2. Aqui o caminho tem o sentido de ser uma estrada e a sua características.   
 ____________________________________________________________________________
 
 ### Caso B — “colher”
@@ -178,8 +181,8 @@ ____________________________________________________________________________
 2. “A **colher** caiu no chão.”
 
 **Explicação:**  
-____________________________________________________________________________  
-____________________________________________________________________________  
+1. A colher tem o sentido de retirar o resultado de algo.  
+2. Aqui tem o sentido de um objeto, sendo o sujeito que sofreu da ação.  
 ____________________________________________________________________________
 
 ### Caso C — programação
@@ -201,8 +204,10 @@ fim
 2. Que informações o compilador precisa consultar para interpretar corretamente esse nome?
 
 **Resposta:**  
-____________________________________________________________________________  
-____________________________________________________________________________  
+1. No primeiro trecho é uma variável para armezenar valores que vão sendo somados dentro do sistema. 
+Já a segunda opção, é responsável por juntar os valores quando é chamada.  
+2.Se os tipos de valores batem entre si, se o valor que foi atribuído é um inteiro e se é possível 
+somar dois inteiros dentro de um sistema.  
 ____________________________________________________________________________
 
 ### Debate
@@ -210,7 +215,8 @@ ____________________________________________________________________________
 Por que um compilador precisa considerar declarações, tipos e escopos para decidir se um código está correto?
 
 **Anotações:**  
-____________________________________________________________________________  
+Ele precisa para manter a segurança e a confiabilidade dentro de um sistema, evitando que algumas interpretações
+possa acontecer de maneira errada. Isso garante uma estabilidade e minimiza os erros na aplicação.  
 ____________________________________________________________________________  
 ____________________________________________________________________________
 
@@ -234,30 +240,31 @@ Responda:
 1. O trecho está sintaticamente correto? Justifique.
 
    **Resposta:**  
-   __________________________________________________________________________  
+   Sim, está correto. Tantos as declarações como na atribuições de valores.  
    __________________________________________________________________________
 
 2. Há incompatibilidade de tipos ou uso de variável não declarada no trecho apresentado?
 
    **Resposta:**  
-   __________________________________________________________________________  
+   Sim, o valor que está sendo multiplicado está errado, deveria estar sendo multiplicado por um 1.1 e não 11.  
    __________________________________________________________________________
 
 3. O programa realiza o objetivo proposto? Justifique.
 
    **Resposta:**  
-   __________________________________________________________________________  
+   Não, há um erro no valor multiplicativo, evitando que o resultado esteja certo.  
    __________________________________________________________________________
 
 4. Classifique o problema como erro sintático, erro semântico estático ou erro lógico.
 
    **Resposta:**  
-   __________________________________________________________________________
+   Erro lógico, uma vez que o valor ficou mal interpretado pela pessoa que tentou resolver o problema.
 
 5. Corrija a linha responsável pelo problema.
 
 ```text
 
+novoSalario := salario * 1.1;
 
 ```
 
@@ -273,25 +280,25 @@ Organize as etapas abaixo na ordem didática mais comum de um compilador:
 
 ### Parte A — Lista numerada
 
-1. __________________________________________________________________________
-2. __________________________________________________________________________
-3. __________________________________________________________________________
+1. Léxica
+2. Sintática
+3. Semântica
 
 ### Parte B — O que cada etapa recebe e produz?
 
 | Etapa | O que analisa? | Exemplo de problema detectado |
 |---|---|---|
-| Análise léxica |  |  |
-| Análise sintática |  |  |
-| Análise semântica |  |  |
+| Análise léxica | analisa os caracteres de forma individuais para formar uma palavra válida | int x = 10 @; |
+| Análise sintática | analisa a estrutura e a ordem que as palavras foram formados | int = x 10; |
+| Análise semântica | analisa o contexto de cada palavra e ver se está em um local adequado para seu uso | int x = "texto"; |
 
 ### Parte C — Fluxograma
 
 Desenhe um fluxo contendo os seguintes elementos:
 
 ```text
-Código-fonte → __________ → tokens → __________ → estrutura sintática
-            → __________ → código validado para as próximas etapas
+Código-fonte → análise léxica → tokens → análise sintática → estrutura sintática
+            → análise sintática → código validado para as próximas etapas
 ```
 
 ### Questão de reflexão
@@ -299,7 +306,10 @@ Código-fonte → __________ → tokens → __________ → estrutura sintática
 Por que a análise semântica normalmente depende dos resultados das análises léxica e sintática?
 
 **Resposta:**  
-____________________________________________________________________________  
+Acredito que ela precisa ter as resposta dos dois para entender o contexto e 
+ver se é valido uma ação que foi definida ou não dentro do sistema. Por exemplo
+atribuir 'aaa' em um inteiro, ele veria que está certo na léxica e na sintática, mas
+seu contexto não é válido.   
 ____________________________________________________________________________  
 ____________________________________________________________________________
 
@@ -310,9 +320,13 @@ ____________________________________________________________________________
 Crie três pequenos exemplos:
 
 1. uma frase ou código com problema de escrita/tokenização;
+   10 := $; -> (Léxica) pois não existe esse caractere ou significado dentro da linguagem
 2. uma construção com erro sintático;
+   Inteiro = aaa -> (Semântico) pois tem diferença entre os tipos 
 3. um programa sintaticamente válido, mas com erro lógico.
-
+ função soma(int a, int b)  ->(Lógico) pois há um sinal errado para o nome da função
+      soma = a-b;
+      return soma;
 Para cada exemplo, apresente a classificação e a justificativa.
 
 ---
@@ -321,8 +335,8 @@ Para cada exemplo, apresente a classificação e a justificativa.
 
 Complete:
 
-- **Léxico** está relacionado a _______________________________________________.
-- **Sintaxe** está relacionada a ______________________________________________.
-- **Semântica** está relacionada a ____________________________________________.
-- **Erro lógico** ocorre quando _______________________________________________.
+- **Léxico** está relacionado a caracteres individuais.
+- **Sintaxe** está relacionada a estrutura e a ordem.
+- **Semântica** está relacionada a significado e o contexto.
+- **Erro lógico** ocorre quando um problema é mal interpretado.
 
